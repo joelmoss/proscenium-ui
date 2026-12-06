@@ -6,8 +6,8 @@ describe Proscenium::UI::Form do
   describe 'combobox_field' do
     let(:user) { User.new }
 
-    def render_form(model = user, **opts, &block)
-      @html = view_context.render(Proscenium::UI::Form.new(model, **opts, &block))
+    def render_form(model = user, **, &)
+      @html = view_context.render(Proscenium::UI::Form.new(model, **, &))
       @subject = Capybara.string(@html)
     end
 
