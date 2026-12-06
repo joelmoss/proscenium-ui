@@ -5,7 +5,8 @@ PATH
       countries (~> 8.1.0)
       literal (~> 1.9.0)
       phonelib (~> 0.10.8)
-      proscenium-phlex (~> 0.6.0)
+      proscenium (>= 0.26)
+      proscenium-phlex (~> 0.8)
       rails (>= 7.2.0, < 9.0)
 
 GEM
@@ -237,27 +238,27 @@ GEM
       dispersion (~> 0.2)
     prettyprint (0.2.0)
     prism (1.9.0)
-    proscenium (0.24.0)
+    proscenium (0.28.1)
       ffi (~> 1.17.0)
-      rails (>= 7.1.0, < 9.0)
-    proscenium (0.24.0-aarch64-linux)
+      rails (>= 8.0.0, < 9.0)
+    proscenium (0.28.1-aarch64-linux-gnu)
       ffi (~> 1.17.0)
-      rails (>= 7.1.0, < 9.0)
-    proscenium (0.24.0-arm64-darwin)
+      rails (>= 8.0.0, < 9.0)
+    proscenium (0.28.1-arm64-darwin)
       ffi (~> 1.17.0)
-      rails (>= 7.1.0, < 9.0)
-    proscenium (0.24.0-x86_64-darwin)
+      rails (>= 8.0.0, < 9.0)
+    proscenium (0.28.1-x86_64-darwin)
       ffi (~> 1.17.0)
-      rails (>= 7.1.0, < 9.0)
-    proscenium (0.24.0-x86_64-linux)
+      rails (>= 8.0.0, < 9.0)
+    proscenium (0.28.1-x86_64-linux-gnu)
       ffi (~> 1.17.0)
-      rails (>= 7.1.0, < 9.0)
-    proscenium-phlex (0.6.0)
+      rails (>= 8.0.0, < 9.0)
+    proscenium-phlex (0.8.0)
       phlex-rails (>= 1.2, < 3.0)
       phlexible (>= 3.1.0)
       prism
-      proscenium (>= 0.21.0)
-      rails (>= 7.1.0, < 9.0)
+      proscenium (~> 0.26)
+      rails (>= 7.2.0, < 9.0)
       require-hooks (~> 0.2)
     psych (5.3.1)
       date
@@ -529,12 +530,12 @@ CHECKSUMS
   pretty_please (0.2.0) sha256=1f00296f946ae8ffd53db25803ed3998d615b9cc07526517dc75fcca6af3a0d3
   prettyprint (0.2.0) sha256=2bc9e15581a94742064a3cc8b0fb9d45aae3d03a1baa6ef80922627a0766f193
   prism (1.9.0) sha256=7b530c6a9f92c24300014919c9dcbc055bf4cdf51ec30aed099b06cd6674ef85
-  proscenium (0.24.0) sha256=dfa1168b6976bbac9245f160824d0667cdca98ddf0b5ee24ff266444d3352869
-  proscenium (0.24.0-aarch64-linux) sha256=8d8b21ed1f7a0950e9c15b6b4d60be419979d47e4a39d6323f2bcf740d1625c7
-  proscenium (0.24.0-arm64-darwin) sha256=b59cff4a80146285352fd2eb727bb5d9152bb5815529236660fc2fc45dbf8d09
-  proscenium (0.24.0-x86_64-darwin) sha256=f17280aa94fc664050f1a91ef00d8ee5541000627630a79d97a4722c73e3d7e2
-  proscenium (0.24.0-x86_64-linux) sha256=a313d4f919f2e11ffae7f968befeba9168c995e2cec393e028716ab4981de078
-  proscenium-phlex (0.6.0) sha256=e18cc2a7e68b5e6e87664348900120f5c0e8d5557410ec800a198bea76162ea9
+  proscenium (0.28.1) sha256=968067d29b4bf5b0566ff94165dc31db06481dc53538175c93380c97df9438b4
+  proscenium (0.28.1-aarch64-linux-gnu) sha256=b0131e835d772704547df6120dd3be8871bb179c463ce8c66793b16838e48587
+  proscenium (0.28.1-arm64-darwin) sha256=415fa81295483623daca30ecd9d5a5bce2f1419403cec627785fc1bc54f1ff7e
+  proscenium (0.28.1-x86_64-darwin) sha256=515b0f418f3410696724aa42749e81e8247e1f877fd4a9db041358422785215e
+  proscenium (0.28.1-x86_64-linux-gnu) sha256=d25d59a4e6f34aa62f0767ba4c06681c99996438172b5c48ee6720ab92a7ab41
+  proscenium-phlex (0.8.0) sha256=e1befdfdf7a545c7b31b157013ed5cbf39f8ee35373c916f8b52687708b06599
   proscenium-ui (0.2.1)
   psych (5.3.1) sha256=eb7a57cef10c9d70173ff74e739d843ac3b2c019a003de48447b2963d81b1974
   public_suffix (7.0.2) sha256=9114090c8e4e7135c1fd0e7acfea33afaab38101884320c65aaa0ffb8e26a857
@@ -594,4 +595,4 @@ CHECKSUMS
   zeitwerk (2.7.5) sha256=d8da92128c09ea6ec62c949011b00ed4a20242b255293dd66bf41545398f73dd
 
 BUNDLED WITH
-  4.0.3
+  4.0.20
