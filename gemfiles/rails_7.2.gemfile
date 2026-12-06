@@ -28,7 +28,7 @@ end
 group :test do
   gem "capybara"
   gem "capybara-playwright-driver"
-  gem "playwright-ruby-client", "~> 1.59.0"
+  gem "playwright-ruby-client", "~> 1.65.0"
   gem "maxitest", "< 7"
   gem "minitest-difftastic"
   gem "minitest-focus"
