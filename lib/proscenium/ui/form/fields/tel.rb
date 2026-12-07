@@ -1,7 +1,19 @@
 # frozen_string_literal: true
 
-require 'phonelib'
-require 'countries/iso3166'
+# phonelib and countries are optional dependencies of proscenium-ui: only this field uses them, so
+# an app that wants `tel_field` adds them to its own Gemfile. The `gem` calls check the bundled
+# versions, the way Active Record's PostgreSQL adapter checks `pg`.
+begin
+  gem 'phonelib', '>= 0.10.8', '< 1'
+  gem 'countries', '~> 8.1'
+  require 'phonelib'
+  require 'countries/iso3166'
+rescue LoadError => e # Gem::LoadError is a LoadError
+  raise LoadError, <<~MSG.squish, cause: e
+    Proscenium::UI's tel_field needs the phonelib (>= 0.10.8, < 1) and countries (~> 8.1) gems:
+    add `gem 'phonelib'` and `gem 'countries'` to your Gemfile. (#{e.message})
+  MSG
+end
 
 module Proscenium::UI::Form::Fields
   class Tel < Base

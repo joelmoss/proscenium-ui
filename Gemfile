@@ -9,6 +9,10 @@ gem 'puma'
 gem 'rails'
 gem 'sqlite3'
 
+# Optional at runtime (see the gemspec), but the tel field is part of the demo app and the tests.
+gem 'countries'
+gem 'phonelib'
+
 gem 'amazing_print'
 gem 'debug', '>= 1.0.0'
 gem 'icons'

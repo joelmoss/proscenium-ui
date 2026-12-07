@@ -2,9 +2,7 @@ PATH
   remote: .
   specs:
     proscenium-ui (0.2.1)
-      countries (~> 8.1.0)
-      literal (~> 1.9.0)
-      phonelib (~> 0.10.8)
+      literal (~> 1.9)
       proscenium (>= 0.26)
       proscenium-phlex (~> 0.8)
       rails (>= 7.2.0, < 9.0)
@@ -205,7 +203,7 @@ GEM
       phlex-rails (>= 1.2.0, < 3.0.0)
       rails (>= 7.2.0, < 9.0.0)
       zeitwerk (>= 2.7, < 3.0)
-    phonelib (0.10.20)
+    phonelib (0.11.1)
     playwright-ruby-client (1.65.1)
       base64
       concurrent-ruby (>= 1.1.6)
@@ -370,6 +368,7 @@ DEPENDENCIES
   appraisal
   capybara
   capybara-playwright-driver
+  countries
   debug (>= 1.0.0)
   icons
   maxitest (< 7)
@@ -377,6 +376,7 @@ DEPENDENCIES
   minitest-focus
   minitest-spec-rails
   phlexible
+  phonelib
   playwright-ruby-client (~> 1.65.0)
   proscenium-ui!
   puma

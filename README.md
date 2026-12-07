@@ -21,6 +21,18 @@ Or install it yourself as:
 $ gem install proscenium-ui
 ```
 
+### Optional dependencies
+
+The telephone field (`tel_field`) needs two gems that Proscenium::UI does not install for you,
+because no other component uses them. If you use it, add both to your Gemfile:
+
+```ruby
+gem "phonelib"   # >= 0.10.8, < 1
+gem "countries"  # ~> 8.1
+```
+
+Without them, rendering a `tel_field` raises a `LoadError` that names the missing gem.
+
 ## Contributing
 Contribution directions go here.
 
