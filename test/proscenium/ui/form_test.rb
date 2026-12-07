@@ -45,7 +45,7 @@ describe Proscenium::UI::Form do
     end
 
     it 'has a hidden _method field' do
-      assert_equal 'patch', find('input[name=_method]', visible: :hidden)[:value]
+      assert_equal 'patch', find_field(name: '_method', type: :hidden, visible: :hidden)[:value]
     end
   end
 
@@ -53,7 +53,7 @@ describe Proscenium::UI::Form do
     let(:user) { User.create! name: 'Joel' }
 
     it 'has a hidden _method field' do
-      assert_equal 'patch', find('input[name=_method]', visible: :hidden)[:value]
+      assert_equal 'patch', find_field(name: '_method', type: :hidden, visible: :hidden)[:value]
     end
   end
 
