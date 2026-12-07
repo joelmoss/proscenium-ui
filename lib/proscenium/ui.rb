@@ -12,6 +12,9 @@ module Proscenium
     LOADER.inflector.inflect('ui' => 'UI', 'ujs' => 'UJS')
     LOADER.enable_reloading if defined?(Rails.root) && Rails.env.development? &&
                                __dir__.start_with?(Rails.root.to_s)
+    # The tel field requires the optional phonelib and countries gems when it loads. Keep it out of
+    # eager loading, so an app without them can still call `Zeitwerk::Loader.eager_load_all`.
+    LOADER.do_not_eager_load("#{__dir__}/ui/form/fields/tel.rb")
     LOADER.setup
 
     class << self

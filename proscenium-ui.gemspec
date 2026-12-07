@@ -25,9 +25,9 @@ Gem::Specification.new do |spec|
     Dir['{lib}/**/*', 'config/props.css', 'MIT-LICENSE', 'README.md', 'package.json']
   end
 
-  spec.add_dependency 'countries', '~> 8.1.0'
-  spec.add_dependency 'literal', '~> 1.9.0'
-  spec.add_dependency 'phonelib', '~> 0.10.8'
+  # phonelib and countries are optional: only the tel field uses them, and it checks for them when
+  # it loads (lib/proscenium/ui/form/fields/tel.rb). Apps that use `tel_field` add both themselves.
+  spec.add_dependency 'literal', '~> 1.9'
   spec.add_dependency 'proscenium', '>= 0.26'
   spec.add_dependency 'proscenium-phlex', '~> 0.8'
   spec.add_dependency 'rails', ['>= 7.2.0', '< 9.0']
