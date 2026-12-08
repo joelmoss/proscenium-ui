@@ -30,5 +30,5 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'literal', '~> 1.9'
   spec.add_dependency 'proscenium', '>= 0.26'
   spec.add_dependency 'proscenium-phlex', '~> 0.8'
-  spec.add_dependency 'rails', ['>= 7.2.0', '< 9.0']
+  spec.add_dependency 'rails', ['>= 8.0.0', '< 9.0']
 end

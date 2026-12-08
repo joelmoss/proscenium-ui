@@ -5,7 +5,7 @@ PATH
       literal (~> 1.9)
       proscenium (>= 0.26)
       proscenium-phlex (~> 0.8)
-      rails (>= 7.2.0, < 9.0)
+      rails (>= 8.0.0, < 9.0)
 
 GEM
   remote: https://rubygems.org/
