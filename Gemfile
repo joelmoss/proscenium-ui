@@ -42,7 +42,7 @@ group :test do
   gem 'playwright-ruby-client', '~> 1.65.0'
   # maxitest 7 requires minitest 6, whose test-runner API is incompatible with Rails 7.2's
   # line filtering. Pin below 7 (minitest 5.x) so the whole supported Rails range stays testable.
-  gem 'maxitest', '< 7'
+  gem 'maxitest', '< 8'
   gem 'minitest-difftastic'
   gem 'minitest-focus'
   gem 'minitest-spec-rails'
