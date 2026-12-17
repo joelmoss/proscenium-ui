@@ -210,7 +210,7 @@ GEM
       phlex-rails (>= 1.2.0, < 3.0.0)
       rails (>= 7.2.0, < 9.0.0)
       zeitwerk (>= 2.7, < 3.0)
-    phonelib (0.11.1)
+    phonelib (0.11.2)
     playwright-ruby-client (1.65.1)
       base64
       concurrent-ruby (>= 1.1.6)
