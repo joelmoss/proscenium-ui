@@ -31,11 +31,11 @@ end
 group :test do
   gem "capybara"
   gem "capybara-playwright-driver"
-  gem "playwright-ruby-client", "~> 1.65.0"
-  gem "maxitest", "< 7"
+  gem "maxitest", "~> 7.2"
   gem "minitest-difftastic"
   gem "minitest-focus"
   gem "minitest-spec-rails"
+  gem "playwright-ruby-client", "~> 1.65.0"
   gem "rainbow", require: false
 end
 
