@@ -21,7 +21,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Lint GitHub Actions workflows and Dependabot config
-        run: pipx run jactionlint==2.7.1
+        run: pipx run jactionlint==2.7.2
 
   rubocop:
     runs-on: ubuntu-latest
