@@ -115,7 +115,7 @@ GEM
       unaccent (~> 0.3)
     crass (1.0.10)
     date (3.7.1)
-    debug (1.13.2)
+    debug (1.13.3)
       irb (~> 1.17)
       reline (>= 0.3.8)
     difftastic (0.8.0)
