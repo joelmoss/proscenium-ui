@@ -126,7 +126,7 @@ GEM
       pretty_please
     dispersion (0.2.0)
       prism
-    drb (2.3.0)
+    drb (2.3.2)
     erb (6.1.0)
     erubi (1.13.1)
     ffi (1.17.4)
@@ -161,7 +161,7 @@ GEM
       net-smtp
     marcel (1.2.1)
     matrix (0.4.3)
-    maxitest (7.2.0)
+    maxitest (7.2.1)
       minitest (>= 6.0.0, < 6.2.0)
     mime-types (3.7.1)
       logger
